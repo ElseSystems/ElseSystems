@@ -2,7 +2,7 @@
 
 Full-stack developer in Brasília, Brazil. I build software that a business actually runs on: multi-tenant scheduling, finance, production systems, and desktop tools that take repetitive work off someone's afternoon.
 
-Six years across TypeScript, Python, and SQL. Open to **remote** roles, any time zone.
+Six years across TypeScript, Python, and SQL — from Angular and React front ends to microservices on AWS and payment integrations in production. Open to **remote** roles, any time zone.
 
 [elsesystems.com](https://elsesystems.com) · [LinkedIn](https://www.linkedin.com/in/samuel-else-b10657367) · [contato@elsesystems.com](mailto:contato@elsesystems.com)
 
@@ -17,7 +17,20 @@ Six years across TypeScript, Python, and SQL. Open to **remote** roles, any time
 [![Node.js](https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/sql-server)
+[![Angular](https://img.shields.io/badge/Angular-DD0031?logo=angular&logoColor=white)](https://angular.dev/)
+[![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)](https://aws.amazon.com/)
+[![Microservices](https://img.shields.io/badge/Microservices-5A29E4?logo=apachekafka&logoColor=white)](#what-i-build)
+[![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)](https://redis.io/)
+[![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?logo=supabase&logoColor=111)](https://supabase.com/)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
+
+## What I build
+
+- **Microservices & APIs** — FastAPI and Node.js services, multi-tenant data isolation (schema-per-tenant on PostgreSQL, row-level security on Supabase), queues with Redis/Bull, real-time with Socket.IO.
+- **Cloud (AWS)** — deploying and running production workloads on AWS, containerized with Docker.
+- **Front ends** — Angular, React, and Next.js apps for operators who use them all day.
+- **Payment gateways** — Asaas (Pix, Pix Automático, card, subscriptions) and Mercado Pago (subscriptions and payments), with webhooks and plan limits.
+- **Integrations** — WhatsApp (Evolution API, Baileys), Google Drive OAuth, OpenAI and Typebot automations.
 
 ## Featured projects
 
