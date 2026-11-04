@@ -66,14 +66,6 @@ I stay on the problem until the person using it can stop babysitting it.
 - A new finance tenant starts isolated, with a chart of accounts, cost centers, and a subscription state, because row-level security is part of the data model.
 - A just-formatted Windows PC loads a software catalog from a USB stick. [Else Automate Instalation](https://github.com/ElseSystems/Else_Automate_instalation) is that tool: express or picked installs, silent switches, portable, no installer for the installer. Python and CustomTkinter. MIT.
 
-## GitHub
-
-<a href="https://github.com/ElseSystems"><img alt="GitHub stats for ElseSystems" width="480" src="https://github-stats-extended.vercel.app/api?username=ElseSystems&amp;show_icons=true&amp;hide_border=true&amp;include_all_commits=true" /></a>
-
-<a href="https://github.com/ElseSystems"><img alt="Top languages for ElseSystems" width="480" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ElseSystems&amp;layout=compact&amp;hide_border=true&amp;langs_count=8" /></a>
-
-<img alt="Contribution streak for ElseSystems" width="480" src="https://streak-stats.demolab.com?user=ElseSystems&amp;hide_border=true" />
-
 ## Contact
 
 | | |
