@@ -52,7 +52,7 @@ Multi-tenant finance console. React 18, TypeScript, Vite, Tailwind, and Supabase
 
 ### [Else Chat](https://github.com/ElseSystems/Else_chat)
 
-WhatsApp service desk used as a white-label base. The tree vendors [AtendeChat](https://github.com/atendechat-org): Express and Sequelize on PostgreSQL, Redis and Bull, Baileys for the WhatsApp session, Socket.IO, and a React 17 client. The source includes tickets and queues, campaigns, a visual flow builder, OpenAI prompts, Typebot, schedules, and per-company plans. Local run is Docker Compose.
+Multi-company WhatsApp service desk by ElseSystems. Built on Express and Sequelize on PostgreSQL, Redis and Bull, Baileys for the WhatsApp session, Socket.IO, and a React 17 client. The source includes tickets and queues, campaigns, a visual flow builder, OpenAI prompts, Typebot, schedules, and per-company plans. Local run is Docker Compose.
 
 ### [Else Cloud](https://github.com/ElseSystems/Else_Cloud)
 
