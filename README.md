@@ -42,7 +42,7 @@ A client books from the shop's own link, including after closing. WhatsApp remin
 
 Proprietary. Version 1.2.1. Built for portfolio review, not as an open-source grant.
 
-### Ocean Production Hub
+### Else_ERP
 
 ERP for production operations. The API is FastAPI, the client is React on Vite, and the database is SQL Server. Private repository; ask me for a walkthrough.
 
