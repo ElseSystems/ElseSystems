@@ -1,5 +1,7 @@
 # Samuel Else
 
+🇺🇸 **English** · 🇧🇷 [Português](README.pt-BR.md)
+
 Full-stack developer in Brasília, Brazil. I build software that a business actually runs on: multi-tenant scheduling, finance, production systems, and desktop tools that take repetitive work off someone's afternoon.
 
 Six years across TypeScript, Python, and SQL — from Angular and React front ends to microservices on AWS and payment integrations in production. Open to **remote** roles, any time zone.
