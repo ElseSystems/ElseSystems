@@ -68,6 +68,10 @@ Fico no problema até a pessoa que usa o sistema não precisar mais ficar vigian
 - Um novo tenant financeiro já nasce isolado, com plano de contas, centros de custo e estado de assinatura, porque a row-level security faz parte do modelo de dados.
 - Um PC Windows recém-formatado instala um catálogo de programas a partir de um pendrive. O [Else Automate Instalation](https://github.com/ElseSystems/Else_Automate_instalation) faz isso: instalação expressa ou escolhida, silenciosa e portátil. Python e CustomTkinter. MIT.
 
+## Publicações
+
+- [Integrações bancárias em um ERP: boleto, PIX, PIX Automático e TED](publicacoes/integracoes-bancarias/README.md) — visão sênior de desenho sobre emitir cobranças e confirmar o recebimento sem tratar o webhook do banco como prova de pagamento.
+
 ## Contato
 
 | | |
