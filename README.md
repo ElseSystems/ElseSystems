@@ -68,6 +68,10 @@ I stay on the problem until the person using it can stop babysitting it.
 - A new finance tenant starts isolated, with a chart of accounts, cost centers, and a subscription state, because row-level security is part of the data model.
 - A just-formatted Windows PC loads a software catalog from a USB stick. [Else Automate Instalation](https://github.com/ElseSystems/Else_Automate_instalation) is that tool: express or picked installs, silent switches, portable, no installer for the installer. Python and CustomTkinter. MIT.
 
+## Publications
+
+- [Banking integrations in an ERP: boleto, PIX, PIX Automático and TED](publicacoes/integracoes-bancarias/README.md) — design notes, in Portuguese, on issuing charges and confirming receipt without treating a bank webhook as proof of payment.
+
 ## Contact
 
 | | |
